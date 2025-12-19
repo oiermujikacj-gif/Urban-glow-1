@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+  <meta charset="utf-8">
+  <title>Urban Glow</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background:#e9ecf1;
+      margin:0;
+      padding:20px;
+    }
+    .contenedor {
+      max-width:700px;
+      margin:auto;
+    }
+    .caja {
+      background:white;
+      padding:18px;
+      margin-bottom:18px;
+      border-radius:8px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align:center;
+      margin-bottom:25px;
+    }
+    img, video {
+      width:100%;
+      border-radius:6px;
+    }
+    video {
+      max-width:250px; 
+      display:block;
+      margin:auto;
+    }
+    table {
+      width:100%;
+      border-collapse:collapse;
+      margin-bottom:15px;
+    }
+    table, th, td {
+      border:1px solid #ccc;
+    }
+    th, td {
+      padding:8px;
+      text-align:left;
+    }
+    input, button {
+      padding:8px;
+      width:100%;
+      margin-top:6px;
+      border-radius:6px;
+      border:1px solid #ccc;
+    }
+    button {
+      background:#111;
+      color:white;
+      cursor:pointer;
+      border:none;
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="contenedor">
+
+  <h1>Urban Glow</h1>
+
+  <div class="caja">
+    <h2>Irudia</h2>
+    <img src="urban.PNG" alt="Urban Glow irudia">
+  </div>
+
+  <div class="caja">
+    <h2>Bideoa</h2>
+    <video controls>
+      <source src="Urban.mp4" type="video/mp4">
+      <source src="Urban.ogg" type="video/ogg">
+      Zure nabigatzaileak ez du bideoa onartzen.
+    </video>
+  </div>
+
+  <div class="caja">
+    <h2>Bezeroaren profila</h2>
+
+    <table>
+      <tr>
+        <th>Adina</th>
+        <td>18 - 30</td>
+      </tr>
+      <tr>
+        <th>Interesa</th>
+        <td>Moda urbana jasangarria</td>
+      </tr>
+    </table>
+
+    <h2>Audioa</h2>
+    <audio src="AMADEO.mp3" controls></audio>
+
+    <h2>Harremanetarako formularioa</h2>
+    <form onsubmit="alert('Bidalia (simulazioa)'); return false;">
+      <input type="text" placeholder="Zure izena" required>
+      <input type="email" placeholder="Zure emaila" required>
+      <button type="submit">Bidali</button>
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>
+
